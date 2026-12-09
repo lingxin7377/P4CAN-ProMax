@@ -1,5 +1,30 @@
 # P4-3can-Lx-promax · 更新说明 · Release Notes
+## v3.35.57 Release Notes
 
+### 简体中文
+- **全新车辆数字化座舱 UI**：新增全屏超跑启动欢迎页（「进入载具」），重构车辆状态首页为数字座舱风格，实时展示档位、车速、SOC 电量与充放电功率、电池温度、车辆锁止、车门/车灯联动及四轮胎压区域（支持 `bar / PSI` 切换，无真实数据时诚实占位），并完美适配手机竖屏与特斯拉车机宽屏双栏视图。
+- **外观跟随系统 & 双色车模**：修复「跟随手机」外观切换逻辑，白天浅色模式自动呈现珍珠白俯视车模，夜间深色模式自动切换金属蓝车模；功能页、实验页与系统页全面统一为默认折叠卡片布局，总线诊断信息归拢至系统页。
+- **快捷指令转向灯修复**：修复打方向盘自动触发转向灯及回正自动关灯的兼容性问题，同时稳定兼容物理拨杆车型与方向盘按键车型，并基于车身真实灯态精准判重与关灯。
+- **召唤稳定性修复**：修复开启「关闭驾驶员监控」后锁车召唤易中止的问题，召唤与驻车期间自动静默驾驶员监控压制与红绿灯辅助注入，不影响无限召唤距离与正常行车辅助。
+- **多硬件平台与区域支持**：同步发布 **P4-CAN（C5 / C6）**、**Waveshare ESP32-S3-CAN-2CH** 与 **T2CAN** 全系列简体中文 / 繁體中文 / English 固件；新增德国区域与地图支持，OTA 升级与日志导出期间自动暂停首页轮询以保持系统稳定。
+
+---
+
+### 繁體中文
+- **全新車輛數位化座艙 UI**：新增全螢幕超跑啟動歡迎頁（「進入載具」），重構車輛狀態首頁為數位座艙風格，即時顯示檔位、車速、SOC 電量與充放電功率、電池溫度、車輛鎖定、車門/車燈聯動及四輪胎壓區域（支援 `bar / PSI` 切換，無真實數據時誠實佔位），完整適配手機直屏與特斯拉車機寬屏雙欄視圖。
+- **外觀跟隨系統 & 雙色車模**：修復「跟隨手機」外觀切換邏輯，日間淺色模式自動呈現珍珠白俯視車模，夜間深色模式自動切換金屬藍車模；功能頁、實驗頁與系統頁全面統一為預設折疊卡片佈局，匯流排診斷資訊集中至系統頁。
+- **快捷指令轉向燈修復**：修復打方向盤自動觸發轉向燈及回正自動關燈的相容性問題，完整支援實體撥桿車型與方向盤按鍵車型，並依據車身真實燈態精準判斷開關。
+- **召喚穩定性修復**：修復開啟「關閉駕駛員監控」後鎖車召喚易中止的問題，召喚與駐車期間自動靜默駕駛員監控壓制與紅綠燈輔助注入，不影響無限召喚距離與正常行車輔助。
+- **多硬體平台與區域支援**：同步發布 **P4-CAN（C5 / C6）**、**Waveshare ESP32-S3-CAN-2CH** 與 **T2CAN** 全系列簡體中文 / 繁體中文 / English 韌體；新增德國區域與地圖支援，OTA 升級與日誌匯出期間自動暫停首頁輪詢以保持系統穩定。
+
+---
+
+### English
+- **New Vehicle Digital Cockpit UI**: Added a full-bleed Roadster launch screen ("ENTER VEHICLE") and redesigned the home view into a modern automotive digital cockpit showing live gear, speed, battery SOC & charging power, pack temperature, lock/door/lamp status, and 4-wheel TPMS layout (`bar / PSI` toggle, honest placeholders when unavailable), with responsive single-column mobile and dual-column Tesla in-car widescreen layouts.
+- **Auto System Theme & Dual-Tone Top-Down Model**: Fixed "Follow System" theme detection so light mode displays the pearl-white vehicle model and dark mode switches to metallic blue; unified Features, Lab, and System pages into clean collapsed-by-default cards with bus diagnostics moved under System.
+- **Steering-Triggered Turn Signal Fix**: Fixed shortcut auto turn-signal trigger and auto-cancel on steering return, ensuring full compatibility across both physical stalk and stalkless button vehicles using live vehicle lamp feedback.
+- **Summon Stability Fix**: Fixed Summon aborts when Driver Monitoring suppression is enabled by muting DMS suppression and traffic-light assist injection during Summon and Park, while preserving unlimited summon distance and normal driving assist.
+- **Multi-Hardware & Region Support**: Published **P4-CAN (C5 / C6)**, **Waveshare ESP32-S3-CAN-2CH**, and **T2CAN** firmware packages in Simplified Chinese, Traditional Chinese, and English; added Germany region/map support and automatic home polling pause during OTA updates and log exports.
 
 # v3.35.56 Release Notes
 
