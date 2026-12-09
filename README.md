@@ -11,11 +11,17 @@
 # v3.35.60 Release Notes
 
 
+# v3.35.60 Release Notes
+
+
+## T2打错包了  用文件名带fix的  之前那份T2我打包错文件夹了 
+
 ---
 
 ## 🇨🇳 简体中文
 
 ### ✨ 新增功能
+- **新增 P4-CAN C6 16MB 版本支持**：正式提供 `C6-16M` 全语种固件（含 OTA 升级包与 16MB 完整烧录包），全面兼容 16MB 与 32MB 硬件，方便已有 16MB 底包设备直接通过网页 OTA 无缝升级。
 - **快捷指令新增「挂 P 挡」动作**：新增 **「挂 P 挡（静止 / 踩刹车）」** 执行动作，支持车辆在 D / R / N 挡停稳后，通过方向盘滚轮等快捷方式一键挂入 P 挡。
 - **新款车型胎压与表显续航支持（P4 / S3）**：新增新款车型四轮胎压显示支持（同时兼容新老款车型），同步补齐表显剩余续航、累计总里程及车内外温度显示，与中控屏读数保持一致。
 
@@ -35,6 +41,7 @@
 ## 🇹🇼 繁體中文
 
 ### ✨ 新增功能
+- **新增 P4-CAN C6 16MB 版本支援**：正式提供 `C6-16M` 全語系韌體（含 OTA 升級包與 16MB 完整燒錄包），全面相容 16MB 與 32MB 硬體，方便既有 16MB 底包設備直接透過網頁 OTA 無縫升級。
 - **快捷指令新增「切入 P 檔」動作**：新增 **「切入 P 檔（靜止 / 踩煞車）」** 執行動作，支援車輛於 D / R / N 檔停穩後，透過方向盤滾輪等快捷方式一鍵切入 P 檔。
 - **新款車型胎壓與表顯續航支援（P4 / S3）**：新增新款車型四輪胎壓顯示支援（同時相容新舊款車型），同步補齊表顯剩餘續航、累計總里程及車內外溫度顯示，與中控螢幕讀數保持一致。
 
@@ -54,6 +61,7 @@
 ## 🇺🇸 English
 
 ### ✨ New Features
+- **New P4-CAN C6 16MB Variant Support**: Added `C6-16M` firmware packages across all languages (both OTA and 16MB FULLFLASH images), compatible with both 16MB and 32MB hardware and enabling seamless Web OTA updates on existing 16MB-flashed devices.
 - **New "Shift to Park" Shortcut Action**: Added **Shift to Park (Stationary / Brake)** so you can shift directly into P from D / R / N using the scroll wheel or other shortcuts once the vehicle comes to a stop.
 - **Expanded TPMS & Dashboard Range Support (P4 / S3)**: Added 4-wheel TPMS support for newer vehicle models alongside legacy models, plus accurate remaining range, odometer, and cabin/ambient temperature readouts aligned with the center display.
 
