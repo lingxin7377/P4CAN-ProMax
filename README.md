@@ -1,6 +1,14 @@
 # P4-3can-Lx-promax · 更新说明 · Release Notes
 ## v3.35.57 Release Notes
 
+### UI 预览 / Preview
+
+| 启动页 | 车辆首页（深色） | 车辆首页（浅色） | 功能 / 实验 | 系统设置 |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO1.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO2.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO3.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO4.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO5.jpg" width="180" /> |
+
+---
+
 ### 简体中文
 - **全新车辆数字化座舱 UI**：新增全屏超跑启动欢迎页（「进入载具」），重构车辆状态首页为数字座舱风格，实时展示档位、车速、SOC 电量与充放电功率、电池温度、车辆锁止、车门/车灯联动及四轮胎压区域（支持 `bar / PSI` 切换，无真实数据时诚实占位），并完美适配手机竖屏与特斯拉车机宽屏双栏视图。
 - **外观跟随系统 & 双色车模**：修复「跟随手机」外观切换逻辑，白天浅色模式自动呈现珍珠白俯视车模，夜间深色模式自动切换金属蓝车模；功能页、实验页与系统页全面统一为默认折叠卡片布局，总线诊断信息归拢至系统页。
@@ -25,7 +33,6 @@
 - **Steering-Triggered Turn Signal Fix**: Fixed shortcut auto turn-signal trigger and auto-cancel on steering return, ensuring full compatibility across both physical stalk and stalkless button vehicles using live vehicle lamp feedback.
 - **Summon Stability Fix**: Fixed Summon aborts when Driver Monitoring suppression is enabled by muting DMS suppression and traffic-light assist injection during Summon and Park, while preserving unlimited summon distance and normal driving assist.
 - **Multi-Hardware & Region Support**: Published **P4-CAN (C5 / C6)**, **Waveshare ESP32-S3-CAN-2CH**, and **T2CAN** firmware packages in Simplified Chinese, Traditional Chinese, and English; added Germany region/map support and automatic home polling pause during OTA updates and log exports.
-
 # v3.35.56 Release Notes
 
 ---
