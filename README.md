@@ -4,6 +4,7 @@
 
 | 启动页 | 车辆首页（深色） | 车辆首页（浅色） | 功能 / 实验 | 系统设置 |
 | :---: | :---: | :---: | :---: | :---: |
+ | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/sponsor/dy.png" width="180" /> 
 | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO1.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO2.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO3.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO4.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO5.jpg" width="180" /> |
 
 ---
