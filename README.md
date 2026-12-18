@@ -8,6 +8,18 @@
 | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO1.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO2.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO3.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO4.jpg" width="180" /> | <img src="https://raw.githubusercontent.com/lingxin7377/P4CAN-ProMax/main/DEMO/DEMO5.jpg" width="180" /> |
 
 ---
+# v3.35.65.fix Release Notes
+
+### 🔧 重点修复与优化
+- **修复37分钟休眠唤醒问题
+- **增加FSD权益隐藏功能
+- **最近工作太忙，好几个开发项目在手里，只能先做一下紧急修复，望谅解
+
+
+
+
+
+
 
 # v3.35.64 Release Notes
 
